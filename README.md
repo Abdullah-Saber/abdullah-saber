@@ -1,27 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=140&section=header&text=Abdullah%20Saber&fontSize=56&fontColor=33FF33&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20%26%20Full%20Stack%20.NET&descSize=16&descAlignY=72&descColor=FF00FF&stroke=33FF33&strokeWidth=3" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=24&duration=3500&pause=900&color=33FF33&background=000000&center=true&vCenter=true&width=640&height=50&lines=%3E+Software+Engineer;%3E+Backend+%26+Full+Stack+.NET;%3E+Cairo%2C+Egypt_" alt="typing" />
-
 <p>
-  <a href="https://abdullah-saber.github.io/MY-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=33FF33&labelColor=000000&color=000000" /></a>
-  <a href="https://linkedin.com/in/abdullah-mohamed-saber/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FFFF&labelColor=000000&color=000000" /></a>
-  <a href="mailto:A.mohammed2256@nu.edu.eg"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FFFF00&labelColor=000000&color=000000" /></a>
-  <a href="https://github.com/Abdullah-Saber"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF00FF&labelColor=000000&color=000000" /></a>
+  <a href="https://abdullah-saber.github.io/MY-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-C0C0C0?style=for-the-badge&logo=vercel&logoColor=000080&labelColor=C0C0C0&color=C0C0C0" /></a>
+  <a href="https://linkedin.com/in/abdullah-mohamed-saber/"><img src="https://img.shields.io/badge/LinkedIn-C0C0C0?style=for-the-badge&logo=linkedin&logoColor=000080&labelColor=C0C0C0&color=C0C0C0" /></a>
+  <a href="mailto:A.mohammed2256@nu.edu.eg"><img src="https://img.shields.io/badge/Email-C0C0C0?style=for-the-badge&logo=gmail&logoColor=000080&labelColor=C0C0C0&color=C0C0C0" /></a>
+  <a href="https://github.com/Abdullah-Saber"><img src="https://img.shields.io/badge/GitHub-C0C0C0?style=for-the-badge&logo=github&logoColor=000080&labelColor=C0C0C0&color=C0C0C0" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Abdullah-Saber&style=flat-square&color=33FF33&labelColor=000000&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Abdullah-Saber&style=flat-square&color=000080&labelColor=808080&label=PROFILE+VIEWS" />
 
 </div>
 
-```
-░▒▓█ ═══════════════════════════════════════════════ █▓▒░
-```
-
-```
-┌─[ ABOUT.TXT ]──────────────────────────────────────────┐
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000080&height=30&section=header&text=About.txt%20-%20Notepad&fontSize=15&fontColor=FFFFFF&fontAlign=14&fontAlignY=52" width="100%" alt="About.txt - Notepad" />
 
 ## 👋 About Me
 
@@ -38,13 +28,7 @@ I've worked on team and freelance projects, led the technical development of a u
 - 📍 Cairo, Egypt
 - 🤝 Open to software engineering roles and meaningful collaborations
 
-```
-└────────────────────────────────────────────────────────┘
-```
-
-```
-┌─[ C:\PROJECTS\FEATURED\ ]──────────────────────────────┐
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000080&height=30&section=header&text=C:\Projects\Featured&fontSize=15&fontColor=FFFFFF&fontAlign=14&fontAlignY=52" width="100%" alt="C:\Projects\Featured" />
 
 ## 🚀 Featured Work
 
@@ -110,13 +94,7 @@ Game development is a creative track I keep exploring through prototypes, game j
 - **Library Management System:** An ASP.NET Core application using Entity Framework and SQL Server. [Repository](https://github.com/Abdullah-Saber/Library-Management-System)
 - **Machine Learning Experiments:** Practical experiments with Python and scikit-learn. [Repository](https://github.com/Abdullah-Saber/Machine-Project)
 
-```
-└────────────────────────────────────────────────────────┘
-```
-
-```
-┌─[ SYSTEM_SPECS.INI ]───────────────────────────────────┐
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000080&height=30&section=header&text=System%20Properties&fontSize=15&fontColor=FFFFFF&fontAlign=14&fontAlignY=52" width="100%" alt="System Properties" />
 
 ## 🧰 Technologies
 
@@ -124,51 +102,45 @@ A selection of technologies I've used across software engineering, academic work
 
 **⚙️ Backend & Databases**
 
-![C#](https://img.shields.io/badge/C%23-000000?style=flat-square&logo=csharp&logoColor=33FF33&labelColor=000000&color=33FF33)
-![.NET](https://img.shields.io/badge/.NET-000000?style=flat-square&logo=dotnet&logoColor=33FF33&labelColor=000000&color=33FF33)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-000000?style=flat-square&logoColor=33FF33&labelColor=000000&color=33FF33)
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-000000?style=flat-square&logoColor=33FF33&labelColor=000000&color=33FF33)
-![SQL Server](https://img.shields.io/badge/SQL_Server-000000?style=flat-square&logo=microsoftsqlserver&logoColor=33FF33&labelColor=000000&color=33FF33)
-![REST APIs](https://img.shields.io/badge/REST_APIs-000000?style=flat-square&logoColor=33FF33&labelColor=000000&color=33FF33)
+![C#](https://img.shields.io/badge/C%23-C0C0C0?style=flat-square&logo=csharp&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![.NET](https://img.shields.io/badge/.NET-C0C0C0?style=flat-square&logo=dotnet&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-C0C0C0?style=flat-square&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-C0C0C0?style=flat-square&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![SQL Server](https://img.shields.io/badge/SQL_Server-C0C0C0?style=flat-square&logo=microsoftsqlserver&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![REST APIs](https://img.shields.io/badge/REST_APIs-C0C0C0?style=flat-square&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
 
 **🌐 Web Development**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=FFFF00&labelColor=000000&color=FFFF00)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=FFFF00&labelColor=000000&color=FFFF00)
-![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=FFFF00&labelColor=000000&color=FFFF00)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=FFFF00&labelColor=000000&color=FFFF00)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=FFFF00&labelColor=000000&color=FFFF00)
+![JavaScript](https://img.shields.io/badge/JavaScript-C0C0C0?style=flat-square&logo=javascript&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![TypeScript](https://img.shields.io/badge/TypeScript-C0C0C0?style=flat-square&logo=typescript&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![React](https://img.shields.io/badge/React-C0C0C0?style=flat-square&logo=react&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![HTML5](https://img.shields.io/badge/HTML5-C0C0C0?style=flat-square&logo=html5&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![CSS3](https://img.shields.io/badge/CSS3-C0C0C0?style=flat-square&logo=css3&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
 
 **☕ Languages & Developer Tools**
 
-![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=00FFFF&labelColor=000000&color=00FFFF)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-000000?style=flat-square&logo=springboot&logoColor=00FFFF&labelColor=000000&color=00FFFF)
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00FFFF&labelColor=000000&color=00FFFF)
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=00FFFF&labelColor=000000&color=00FFFF)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FFFF&labelColor=000000&color=00FFFF)
-![Postman](https://img.shields.io/badge/Postman-000000?style=flat-square&logo=postman&logoColor=00FFFF&labelColor=000000&color=00FFFF)
+![Java](https://img.shields.io/badge/Java-C0C0C0?style=flat-square&logo=openjdk&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-C0C0C0?style=flat-square&logo=springboot&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Python](https://img.shields.io/badge/Python-C0C0C0?style=flat-square&logo=python&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Git](https://img.shields.io/badge/Git-C0C0C0?style=flat-square&logo=git&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![GitHub](https://img.shields.io/badge/GitHub-C0C0C0?style=flat-square&logo=github&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Postman](https://img.shields.io/badge/Postman-C0C0C0?style=flat-square&logo=postman&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
 
 **🎮 Game Development & 3D**
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=FF00FF&labelColor=000000&color=FF00FF)
-![Blender](https://img.shields.io/badge/Blender-000000?style=flat-square&logo=blender&logoColor=FF00FF&labelColor=000000&color=FF00FF)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=FF00FF&labelColor=000000&color=FF00FF)
-![WebGL](https://img.shields.io/badge/WebGL-000000?style=flat-square&logo=webgl&logoColor=FF00FF&labelColor=000000&color=FF00FF)
-![VR](https://img.shields.io/badge/VR-000000?style=flat-square&logoColor=FF00FF&labelColor=000000&color=FF00FF)
+![Unity](https://img.shields.io/badge/Unity-C0C0C0?style=flat-square&logo=unity&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Blender](https://img.shields.io/badge/Blender-C0C0C0?style=flat-square&logo=blender&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Three.js](https://img.shields.io/badge/Three.js-C0C0C0?style=flat-square&logo=threedotjs&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![WebGL](https://img.shields.io/badge/WebGL-C0C0C0?style=flat-square&logo=webgl&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![VR](https://img.shields.io/badge/VR-C0C0C0?style=flat-square&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
 
 **🧠 Applied Machine Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=FF8800&labelColor=000000&color=FF8800)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-000000?style=flat-square&logoColor=FF8800&labelColor=000000&color=FF8800)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=FF8800&labelColor=000000&color=FF8800)
+![PyTorch](https://img.shields.io/badge/PyTorch-C0C0C0?style=flat-square&logo=pytorch&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-C0C0C0?style=flat-square&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-C0C0C0?style=flat-square&logo=scikitlearn&logoColor=000080&labelColor=C0C0C0&color=C0C0C0)
 
-```
-└────────────────────────────────────────────────────────┘
-```
-
-```
-┌─[ HIGH_SCORES.DAT ]────────────────────────────────────┐
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000080&height=30&section=header&text=Achievements&fontSize=15&fontColor=FFFFFF&fontAlign=14&fontAlignY=52" width="100%" alt="Achievements" />
 
 ## 🏆 Achievements & Recognition
 
@@ -183,13 +155,7 @@ A selection of technologies I've used across software engineering, academic work
 | 💡 **ITIDA / ITAC** | NUVerse received project funding approval |
 | 🎓 **ITCS Partial Scholarship** | Nile University scholarship |
 
-```
-└────────────────────────────────────────────────────────┘
-```
-
-```
-┌─[ C:\EDUCATION\ ]──────────────────────────────────────┐
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000080&height=30&section=header&text=C:\Education&fontSize=15&fontColor=FFFFFF&fontAlign=14&fontAlignY=52" width="100%" alt="C:\Education" />
 
 ## 🎓 Education & Professional Development
 
@@ -202,40 +168,26 @@ A selection of technologies I've used across software engineering, academic work
 - **ITIDA GIGs / EYouth Freelancing Program** — Completed · Freelancing fundamentals and client/project workflows
 - **Zewail City Summer Training** — Computer vision and object detection in industrial environments
 
-```
-└────────────────────────────────────────────────────────┘
-```
-
-```
-┌─[ STATS.EXE ]──────────────────────────────────────────┐
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000080&height=30&section=header&text=Stats.exe&fontSize=15&fontColor=FFFFFF&fontAlign=14&fontAlignY=52" width="100%" alt="Stats.exe" />
 
 ## 📈 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullah-Saber&show_icons=true&theme=chartreuse-dark&hide_border=true&rank_icon=github&bg_color=000000&title_color=33FF33&icon_color=FF00FF&text_color=33FF33" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Saber&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6&bg_color=000000&title_color=33FF33&text_color=33FF33" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullah-Saber&show_icons=true&hide_border=false&rank_icon=github&bg_color=C0C0C0&border_color=808080&title_color=000080&icon_color=000080&text_color=000000" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Saber&layout=compact&hide_border=false&langs_count=6&bg_color=C0C0C0&border_color=808080&title_color=000080&text_color=000000" />
 
-<img src="https://streak-stats.demolab.com?user=Abdullah-Saber&theme=dark&hide_border=true&background=000000&ring=33FF33&fire=FF00FF&currStreakLabel=33FF33&sideLabels=33FF33&currStreakNum=33FF33&sideNums=33FF33&dates=00FFFF" />
+<img src="https://streak-stats.demolab.com?user=Abdullah-Saber&hide_border=false&border=808080&background=C0C0C0&ring=000080&fire=FF0000&currStreakLabel=000080&sideLabels=000080&currStreakNum=000000&sideNums=000000&dates=404040" />
 
 </div>
-
-```
-└────────────────────────────────────────────────────────┘
-```
-
-```
-░▒▓█ ═══════════════════════════════════════════════ █▓▒░
-```
 
 <div align="center">
 
 ### Let's build something meaningful.
 
-<a href="https://abdullah-saber.github.io/MY-Portfolio/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-33FF33?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=33FF33" /></a>
-<a href="https://linkedin.com/in/abdullah-mohamed-saber/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-00FFFF?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=00FFFF" /></a>
+<a href="https://abdullah-saber.github.io/MY-Portfolio/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-C0C0C0?style=for-the-badge&logo=vercel&logoColor=000080&labelColor=C0C0C0" /></a>
+<a href="https://linkedin.com/in/abdullah-mohamed-saber/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-C0C0C0?style=for-the-badge&logo=linkedin&logoColor=000080&labelColor=C0C0C0" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&section=footer&stroke=33FF33&strokeWidth=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=C0C0C0&height=36&section=footer&stroke=808080&strokeWidth=2" width="100%" />
 
 </div>
