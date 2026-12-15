@@ -41,7 +41,7 @@
       <h3>🏛️ NUVerse</h3>
       <p><b>Nile University VR Digital Twin</b></p>
       <p>A 1:1 virtual campus with interactive spaces and virtual tours, built by translating campus references into optimized 3D assets and a Unity VR experience.</p>
-      <p><b>Role:</b> Team Leader & Technical Contributor</p>
+      <p><b>Role:</b> 3D environment and unity developer & Technical Contributor</p>
       <p>
         <img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white" />
         <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
