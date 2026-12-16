@@ -301,14 +301,6 @@ A creative track explored through game jams, Unity/VR experiments, and 3D work. 
   <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Saber&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0D1117&title_color=70A5FD&text_color=C9D1D9" alt="Top languages" />
 </div>
 
-<div align="center">
-  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=Abdullah-Saber&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-Saber&bg_color=0D1117&color=70A5FD&line=23B5AF&point=FFB86C&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub activity graph" />
-</div>
-
 ---
 
 <!-- ========================= FOOTER ========================= -->
