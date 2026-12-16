@@ -64,96 +64,73 @@
   <i>A few things I've enjoyed designing, building, and learning from.</i>
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 Medixa AI</h3>
-      <p><b>Medical Lab Management Platform</b></p>
-      <p>Full-stack platform for patient and doctor workflows, tests, appointments, reports, and medical history, with AI-assisted document and result interpretation.</p>
-      <p><b>Role:</b> Team Lead & Backend Architect</p>
-      <p>
-        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-        <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img src="https://img.shields.io/badge/EF_Core-68217A?style=flat-square" />
-        <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      </p>
-      <a href="https://github.com/Abdullah-Saber/medixa-ai-backend">Backend</a> ·
-      <a href="https://github.com/Abdullah-Saber/Medixa-AI">Project</a>
-    </td>
+### 🏥 Medixa AI
+**Medical Lab Management Platform**
 
-    <td width="50%" valign="top">
-      <h3>🏛️ NUVerse</h3>
-      <p><b>Nile University VR Digital Twin</b></p>
-      <p>A 1:1 virtual campus with interactive spaces and virtual tours, built by translating campus references into optimized 3D assets and a Unity VR experience.</p>
-      <p><b>Role:</b> 3D Environment and Unity Developer & Technical Contributor</p>
-      <p>
-        <img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white" />
-        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-        <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" />
-        <img src="https://img.shields.io/badge/VR-7B61FF?style=flat-square" />
-      </p>
-      <p>🥇 <b>1st place</b> across university graduation project committees · ITIDA/ITAC funding approval</p>
-      <a href="https://github.com/Abdullah-Saber/Grad-Project">Project repository</a>
-    </td>
-  </tr>
+Full-stack platform for patient and doctor workflows, tests, appointments, reports, and medical history, with AI-assisted document and result interpretation.
 
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌍 NASA Space Apps Challenge</h3>
-      <p><b>Two consecutive participations</b></p>
-      <p><b>Will It Rain on My Parade?</b> — Weather forecasting with deep learning and NASA Earth-observation data.</p>
-      <p><b>Abundant but Not Forgotten</b> — An interactive 3D storytelling experience introducing younger audiences to lunar and Martian exploration technologies.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" />
-        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=111111" />
-      </p>
-      <a href="https://github.com/Abdullah-Saber/Will-It-Rain-In-My-Parade-NASA-Challenge">Weather project</a>
-    </td>
+- **Role:** Team Lead & Backend Architect
+- **Tech:** `C#` `ASP.NET Core` `EF Core` `SQL Server` `React`
+- **Links:** [Backend Repository](https://github.com/Abdullah-Saber/medixa-ai-backend) · [Project Repository](https://github.com/Abdullah-Saber/Medixa-AI)
 
-    <td width="50%" valign="top">
-      <h3>🧠 Stemmy — AI STEM Tutor</h3>
-      <p><b>Interactive learning & computer vision</b></p>
-      <p>An AI-assisted learning concept exploring student engagement through computer vision and interactive learning features. Showcased at the <b>20th UGRF Exhibition</b>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-        <img src="https://img.shields.io/badge/YOLOv8-111111?style=flat-square" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      </p>
-      <a href="https://github.com/Abdullah-Saber/Stemmy-Omega-Team">Project repository</a>
-    </td>
-  </tr>
+---
 
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎮 Game Development</h3>
-      <p><b>Unity prototypes & interactive experiments</b></p>
-      <p>A creative track explored through game jams, Unity/VR experiments, and 3D work. <b>TRUST ISSUES</b> received 2nd place in the Visuals category at Brackeys Game Jam.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white" />
-        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-        <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" />
-      </p>
-    </td>
+### 🏛️ NUVerse
+**Nile University VR Digital Twin**
 
-    <td width="50%" valign="top">
-      <h3>🌐 More Builds</h3>
-      <p><b>Koda</b> — React & TypeScript clothing-brand landing page.<br />
-        <a href="https://github.com/Abdullah-Saber/Koda_landing-page">Repo</a> ·
-        <a href="https://abdullah-saber.github.io/Koda_landing-page/">Live demo</a>
-      </p>
-      <p><b>Library Management System</b> — ASP.NET Core, Entity Framework, and SQL Server.<br />
-        <a href="https://github.com/Abdullah-Saber/Library-Management-System">Repository</a>
-      </p>
-      <p><b>Machine Learning Experiments</b> — Python and scikit-learn.<br />
-        <a href="https://github.com/Abdullah-Saber/Machine-Project">Repository</a>
-      </p>
-    </td>
-  </tr>
-</table>
+A 1:1 virtual campus with interactive spaces and virtual tours, built by translating campus references into optimized 3D assets and a Unity VR experience.
+
+- **Role:** 3D Environment and Unity Developer & Technical Contributor
+- **Tech:** `Unity` `C#` `Blender` `VR`
+- 🥇 **1st place** across university graduation project committees · ITIDA/ITAC funding approval
+- **Repository:** [NUVerse Project](https://github.com/Abdullah-Saber/Grad-Project)
+
+---
+
+### 🌍 NASA Space Apps Challenge
+**Two Consecutive Participations**
+
+**Will It Rain on My Parade?** — Weather forecasting with deep learning and NASA Earth-observation data.
+
+**Abundant but Not Forgotten** — An interactive 3D storytelling experience introducing younger audiences to lunar and Martian exploration technologies.
+
+- **Tech:** `Python` `Three.js` `WebGL` `GSAP`
+- **Repository:** [Weather Project](https://github.com/Abdullah-Saber/Will-It-Rain-In-My-Parade-NASA-Challenge)
+
+---
+
+### 🧠 Stemmy — AI STEM Tutor
+**Interactive Learning & Computer Vision**
+
+An AI-assisted learning concept exploring student engagement through computer vision and interactive learning features. Showcased at the **20th UGRF Exhibition**.
+
+- **Tech:** `Python` `PyTorch` `YOLOv8` `React`
+- **Repository:** [Stemmy Project](https://github.com/Abdullah-Saber/Stemmy-Omega-Team)
+
+---
+
+### 🎮 Game Development
+**Unity Prototypes & Interactive Experiments**
+
+A creative track explored through game jams, Unity/VR experiments, and 3D work. **TRUST ISSUES** received 2nd place in the Visuals category at Brackeys Game Jam.
+
+- **Tech:** `Unity` `C#` `Blender`
+
+---
+
+### 🌐 More Builds
+
+**Koda** — React & TypeScript clothing-brand landing page.
+
+[Repository](https://github.com/Abdullah-Saber/Koda_landing-page) · [Live Demo](https://abdullah-saber.github.io/Koda_landing-page/)
+
+**Library Management System** — ASP.NET Core, Entity Framework, and SQL Server.
+
+[Repository](https://github.com/Abdullah-Saber/Library-Management-System)
+
+**Machine Learning Experiments** — Python and scikit-learn.
+
+[Repository](https://github.com/Abdullah-Saber/Machine-Project)
 
 ---
 
