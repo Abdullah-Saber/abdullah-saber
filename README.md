@@ -28,6 +28,8 @@
   <img src="https://komarev.com/ghpvc/?username=Abdullah-Saber&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
+---
+
 <!-- ========================= ABOUT ========================= -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:23B5AF&height=3&section=header" width="100%" />
@@ -49,6 +51,8 @@
   <img src="https://img.shields.io/badge/🎮_Creative_Side-Unity_&_VR-222222?style=for-the-badge&logo=unity&logoColor=white" />
   <img src="https://img.shields.io/badge/📍_Based_in-Cairo,_Egypt-EF6C35?style=for-the-badge" />
 </div>
+
+---
 
 <!-- ========================= FEATURED PROJECTS ========================= -->
 
@@ -151,6 +155,8 @@
   </tr>
 </table>
 
+---
+
 <!-- ========================= TECH STACK ========================= -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:FF6B6B&height=3&section=header" width="100%" />
@@ -207,6 +213,8 @@
   <img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" alt="Git, GitHub, Postman" />
 </p>
 
+---
+
 <!-- ========================= COMPETITIVE PROGRAMMING ========================= -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:23B5AF&height=3&section=header" width="100%" />
@@ -220,14 +228,8 @@
 <h3 align="center">🟠 LeetCode</h3>
 
 <p align="center">
-  <a href="https://leetcode.com/u/Abdullah_Saber/">
-    <img src="https://leetcard.jacoblin.cool/Abdullah_Saber?theme=dark&font=Fira+Code&colors=0D1117,161B22,C9D1D9,8B949E,70A5FD,23B5AF,BF91F3,FFB86C" width="90%" alt="LeetCode Statistics" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcard.jacoblin.cool/Abdullah_Saber?ext=contest&theme=dark&font=Fira+Code&colors=0D1117,161B22,C9D1D9,8B949E,70A5FD,23B5AF,BF91F3,FFB86C">
-    <img src="https://leetcard.jacoblin.cool/Abdullah_Saber?ext=contest&theme=dark&font=Fira+Code&colors=0D1117,161B22,C9D1D9,8B949E,70A5FD,23B5AF,BF91F3,FFB86C" width="90%" alt="LeetCode Contest Rating" />
+  <a href="https://leetcode.com/u/YdZkXBHU04/">
+    <img src="https://leetcard.jacoblin.cool/YdZkXBHU04?theme=dark&font=Fira+Code&colors=0D1117,161B22,C9D1D9,8B949E,70A5FD,23B5AF,BF91F3,FFB86C" width="90%" alt="LeetCode Statistics" />
   </a>
 </p>
 
@@ -240,19 +242,15 @@
 </p>
 
 <p align="center">
-  <a href="https://codeforces-stats-vlx.vercel.app/api/graph?username=Abdullah-saber&theme=tokyonight">
-    <img src="https://codeforces-stats-vlx.vercel.app/api/graph?username=Abdullah-saber&theme=tokyonight" width="90%" alt="Codeforces Rating History" />
+  <a href="https://leetcode.com/u/YdZkXBHU04/">
+    <img src="https://img.shields.io/badge/LeetCode-YdZkXBHU04-70A5FD?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Profile" />
+  </a>
+  <a href="https://codeforces.com/profile/Abdullah-saber">
+    <img src="https://img.shields.io/badge/Codeforces-Abdullah--saber-23B5AF?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile" />
   </a>
 </p>
 
-<p align="center">
-  <a href="https://leetcode.com/u/Abdullah_Saber/">
-    <img src="https://img.shields.io/badge/LeetCode-Abdullah__Saber-70A5FD?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="https://codeforces.com/profile/Abdullah-saber">
-    <img src="https://img.shields.io/badge/Codeforces-Abdullah--saber-23B5AF?style=for-the-badge&logo=codeforces&logoColor=white" />
-  </a>
-</p>
+---
 
 <!-- ========================= ACHIEVEMENTS ========================= -->
 
@@ -270,6 +268,8 @@
 | 🎓 UGRF — 22nd Exhibition | Aura Space academic poster |
 | 💡 ITIDA / ITAC | NUVerse received project funding approval |
 | 🎓 ITCS Scholarship | Partial scholarship at Nile University |
+
+---
 
 <!-- ========================= EDUCATION ========================= -->
 
@@ -307,6 +307,8 @@
   </tr>
 </table>
 
+---
+
 <!-- ========================= GITHUB STATS ========================= -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2C5364,50:6C63FF,100:23B5AF&height=3&section=header" width="100%" />
@@ -329,6 +331,8 @@
 <div align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-Saber&bg_color=0D1117&color=70A5FD&line=23B5AF&point=FFB86C&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub activity graph" />
 </div>
+
+---
 
 <!-- ========================= FOOTER ========================= -->
 
