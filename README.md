@@ -210,12 +210,6 @@ A creative track explored through game jams, Unity/VR experiments, and 3D work. 
   </a>
 </p>
 <p align="center">
-  <a href="https://cf-leed.at?id=Abdullah-saber">
-    <img src="https://cf-leed.at?id=Abdullah-saber" width="90%" alt="Codeforces Activity Heatmap" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://leetcode.com/u/YdZkXBHU04/">
     <img src="https://img.shields.io/badge/LeetCode-YdZkXBHU04-70A5FD?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Profile" />
   </a>
