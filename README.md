@@ -209,15 +209,6 @@ A creative track explored through game jams, Unity/VR experiments, and 3D work. 
     <img src="https://leetcard.jacoblin.cool/YdZkXBHU04?theme=dark&font=Fira+Code&colors=0D1117,161B22,C9D1D9,8B949E,70A5FD,23B5AF,BF91F3,FFB86C&ext=heatmap" width="90%" alt="LeetCode Statistics and Activity Heatmap" />
   </a>
 </p>
-
-<h3 align="center">🔵 Codeforces</h3>
-
-<p align="center">
-  <a href="https://codeforces.com/profile/Abdullah-saber">
-    <img src="https://codeforces-stats-vlx.vercel.app/api/card?username=Abdullah-saber&theme=tokyonight" width="90%" alt="Codeforces Statistics" />
-  </a>
-</p>
-
 <p align="center">
   <a href="https://cf-leed.at?id=Abdullah-saber">
     <img src="https://cf-leed.at?id=Abdullah-saber" width="90%" alt="Codeforces Activity Heatmap" />
@@ -227,9 +218,6 @@ A creative track explored through game jams, Unity/VR experiments, and 3D work. 
 <p align="center">
   <a href="https://leetcode.com/u/YdZkXBHU04/">
     <img src="https://img.shields.io/badge/LeetCode-YdZkXBHU04-70A5FD?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Profile" />
-  </a>
-  <a href="https://codeforces.com/profile/Abdullah-saber">
-    <img src="https://img.shields.io/badge/Codeforces-Abdullah--saber-23B5AF?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile" />
   </a>
 </p>
 
